@@ -21,7 +21,7 @@ yet on a real machine. If you try it on one, please open an issue and say how it
 
 ## The network
 
-It's a GRU, a kind of recurrent network, with 60 units and 21,632 weights. It picks one whole word at a
+It's a [GRU](https://en.wikipedia.org/wiki/Gated_recurrent_unit), a type of [recurrent neural network[(https://en.wikipedia.org/wiki/Recurrent_neural_network), with 60 units and 21,632 weights. It picks one whole word at a
 time from a list of 385, or a mark such as a full stop.
 
 - **Size:** 2 bits for each recurrent weight and 4 bits for each number in the word table, about 7.4K
@@ -33,9 +33,9 @@ time from a list of 385, or a mark such as a full stop.
 - **Checked word for word:** given the same random numbers, the ZX81 program and its Python copy write
   the same words, and the tests check it.
 
-### What it learned from
+### Training data
 
-Most of the training text comes from sentence patterns, such as `SOMEONE HAS LEFT {o} {l}`, filled in
+Most of the training data comes from sentence patterns, such as `SOMEONE HAS LEFT {o} {l}`, filled in
 with whatever belongs in each of 31 kinds of place. About 100 more lines are adapted from Lovecraft, Poe,
 Stoker, Hodgson, Le Fanu and others now out of copyright.
 
@@ -52,7 +52,7 @@ A perfect imitator of the patterns would hit a line it had been shown about 47% 
 so 39% isn't a sign of memorising. The last row has some of the best lines in it, such as
 `NOTHING SPEAKS HERE BUT THE FLOOR`, and some of the worst, such as `IT IS TOO COLD TO BONES`.
 
-## Building it
+## Building the model
 
 You need:
 
@@ -74,7 +74,7 @@ python3 model/sample.py
 python3 zx81/speak.py "DARK CELLAR" "OPEN CHEST" "GO NORTH"
 ```
 
-## Training your own
+## Training your own model
 
 ```sh
 make train                                          # about 50 minutes on two CPU cores, no GPU
@@ -91,7 +91,7 @@ make WEIGHTS=$PWD/model/build/trained.npz           # build the ZX81 program wit
 You won't get exactly the released network. That one took a longer route, starting from earlier versions
 of itself. A full run of this script gave one that sticks closer to its patterns:
 
-| | Released | Trained from nothing |
+| | Released v1.0 | Trained from scratch |
 |---|---|---|
 | Recited | 39% | 47% |
 | Never shown, but sensible | 53% | 50% |
@@ -122,6 +122,7 @@ zx81/test/            plays the real program in an emulator and checks every wor
 ```
 
 ## Credits and rights
+
 
 - **Borrowed lines:** `model/data/borrowed.txt` names the author of each. All of them died more than 70
   years ago. The lines are cut down and reworded to fit 390 words, so don't quote them as the originals.
