@@ -123,7 +123,7 @@ zx81/test/            plays the real program in an emulator and checks every wor
 
 ## Credits and rights
 
-
+- **Python and ASM code:** Full disclosure. I am not smart enough to build this myself. Claude Code did the heavy lifting.
 - **Borrowed lines:** `model/data/borrowed.txt` names the author of each. All of them died more than 70
   years ago. The lines are cut down and reworded to fit 390 words, so don't quote them as the originals.
 - **Not included:** the ZX81 ROM and any emulator. `get_emulator.sh` downloads
