@@ -3,7 +3,7 @@
 A recurrent neural network that runs on a 16K ZX81 and writes gothic text-adventure rooms, with
 everything needed to train it and build the ZX81 program.
 
-![The ZX81 program describing a haunted library, an opened chest and what lies to the north](docs/zx81.gif)
+![The ZX81 program describing a haunted library, an opened chest and what lies to the north](docs/gothic-four.gif)
 
 *Recorded from an emulator, at four times real speed.*
 
