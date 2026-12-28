@@ -1,0 +1,102 @@
+# Lines adapted from authors now out of copyright, cut down to the 390-word vocabulary: place | author | line, as word units (+S = add an S)
+bridge | Radcliffe | THE @ IS BROKEN .
+stairs | Lovecraft | THERE IS NO LIGHT ABOVE .
+stairs | Lovecraft | FROM BELOW NO SOUND COME +S .
+ship | Varney the Vampire | THE DECK RUN +S WITH BLOOD .
+church | Lovecraft | THE CARVING +S ARE OLDER THAN MAN .
+library | Poe | A BLACK BIRD SITS ABOVE THE DOOR .
+library | Le Fanu | THERE IS NOT LIGHT TO READ BY .
+bedroom | Stoker | THERE IS A SCRATCHING AT THE WINDOW .
+attic | Poe | THE CORNER +S ARE LOST IN SHADOW .
+attic | Stoker | THE WINDOW +S ARE THICK WITH DUST .
+forest | Hodgson | THERE IS A SOUND OF MOVING LEAVES .
+church | Poe | THE DOOR OF THE @ STAND +S OPEN .
+corridor | Radcliffe | A FAINT LIGHT GLIMMERS UNDER THE LAST DOOR .
+house | Poe | THE WINDOW +S ARE LIKE EMPTY EYE +S .
+street | Poe | LONG GRASS GROW +S BETWEEN THE STONE +S .
+ruins | Varney the Vampire | THERE IS NOTHING ALIVE AMONG THE STONE +S .
+mountain | Hodgson | THE @ IS FULL OF STRANGE THING +S .
+swamp | Lovecraft | THE THING +S IN THE @ ARE OLDER THAN MAN .
+ship | Poe | THE CREW ARE OLD , AND DO NOT SEE YOU .
+kitchen | Poe | ON A CHAIR LIE +S A RAZOR , WET WITH BLOOD .
+street | Poe | THE @ IS EMPTY , FOR THE RED DEATH IS HERE .
+church | Poe | THE STATUE IS VEILED .
+laboratory | Lovecraft | THE STARS ARE RIGHT .
+moor | M R James | THE WIND IS BITTER .
+crypt | Stoker | THERE IS A STRANGE , BITTER SMELL .
+street | Le Fanu | THE @ IS DESERTED .
+house | Le Fanu | THE ROOM IS DARK AND DESERTED .
+crypt | Poe | THE @ IS TERRIBLY DAMP .
+bedroom | Lovecraft | THE ROOM IS DEADLY COLD .
+house | Hodgson | THE @ IS PERFECTLY SILENT .
+house | Radcliffe | THE DOOR SLOWLY OPEN +S .
+gate | Varney the Vampire | THE @ OPEN +S SLOWLY , AND NO ONE IS THERE .
+forest | Hodgson | THE TREE +S STILL DRIP .
+lake | Lovecraft | SOMETHING IS STILL DOWN THERE .
+crypt | Poe | THE AIR IS COLD AND MISTY .
+moor | Bronte | THERE IS NO MOON , AND EVERYTHING LIE +S IN MISTY DARKNESS .
+kitchen | Bronte | THE FIRE HAS BURNED TO ASHES .
+tower | Lovecraft | A HIDEOUS THING CROSSES THE MOON .
+dungeon | Le Fanu | THE WALL +S ARE A PRISON .
+forest | Lovecraft | THE TREE +S GROW TOO THICKLY .
+sea | Stoker | A GREY MIST HIDES THE SEA .
+cave | Stoker | THE FLOOR IS WET AND SMOOTH .
+any | Hodgson | THE SILENCE IS FULL OF HORROR .
+laboratory | Shelley | THE CANDLE IS NEARLY BURNED OUT .
+crypt | Varney the Vampire | THE BODY IS NOT IN ITS COFFIN .
+bedroom | Poe | DARK CURTAINS HANG UPON THE WALL +S .
+house | Poe | DARK CURTAINS HANG UPON THE WALL +S .
+bedroom | Hodgson | THERE IS SOMETHING AT THE DOOR HANDLE .
+corridor | Le Fanu | THE DOOR AT THE END IS LOCKED .
+swamp | Stoker | THE MIST SEEM +S TO CREEP CLOSER .
+sea | Lovecraft | THE SMELL OF THE FISH IS MADDENING .
+cave | Lovecraft | THE SMELL RISING FROM BELOW IS TERRIBLE .
+sewer | Lovecraft | THE STENCH FROM BELOW IS TERRIBLE .
+mountain | Shelley | THE FIELD OF ICE HAS NO END .
+moor | Lovecraft | NOTHING IS EVER STILL IN THE NIGHT .
+laboratory | Stoker | THE GREEN LIGHT IS ITSELF A HORROR .
+church | M R James | THE @ BEGINS TO FILL WITH SHADOW +S .
+kitchen | Le Fanu | A LOW FIRE BURN +S IN THE GRATE .
+stairs | Hodgson | THERE ARE SLOW STEP +S ON THE STAIRS .
+swamp | Poe | THERE IS NO QUIET HERE , NOR SILENCE .
+lake | Stoker | THE WATER RISE +S , AND RISE +S .
+sea | Shelley | THE MOON IS JUST RISING FROM THE SEA .
+ship | Poe | THE SHIP IS GOING DOWN INTO THE DEEP .
+cave | Lovecraft | THERE IS A WITHERING , ICE COLD WIND .
+inn | Stoker | SOMEONE HAS HUNG A CROSS ON YOUR DOOR .
+corridor | Lovecraft | THE SHADOW +S AND THE STENCH ARE EVERYWHERE .
+laboratory | Lewis | THE ROOM IS FILLED WITH A SMELL OF FIRE .
+garden | Poe | THE EARTH IS TRAMPLED AND THE ROSES ARE BROKEN .
+gate | Bronte | THE LIGHT OF A LAMP GLIMMERS THROUGH THE @ .
+garden | Lovecraft | EVERYTHING GROW +S GREY AND FALL +S TO DUST .
+swamp | Lovecraft | THE SLIME AT THE BOTTOM SEEM +S TO BREATHE .
+sea | Lovecraft | ABOVE THE WAVES RISE GREEN AND DRIPPING TOWER +S .
+library | Poe | THERE COME +S A LIGHT TAP AT THE @ DOOR .
+garden | Hodgson | THE MOON SHOW +S THE @ , EMPTY AND SILENT .
+lake | Poe | THE DEEP WATER CLOSE +S OVER THE RUINS IN SILENCE .
+bridge | Le Fanu | THE RUINS OF A CASTLE ARE NOT FAR AWAY .
+bridge | Lovecraft | A FAINT TRACK LEAD +S AWAY TO THE TREE +S .
+hall | Radcliffe | A TRACK OF BLOOD LEAD +S ALONG THE FLOOR .
+hall | Stoker | SLOW , CAREFUL STEP +S COME ALONG THE @ .
+forest | Radcliffe | THERE IS A TERRIBLE SIGHT AMONG THE TREE +S BELOW .
+graveyard | Varney the Vampire | EARTH FALL +S ON A COFFIN LID WITH A HOLLOW SOUND .
+tower | Stoker | THE @ STAND +S ON THE VERY EDGE OF A TERRIBLE CLIFF .
+inn | Varney the Vampire | THE @ IS CROWDED , BUT VERY QUIET .
+house | Hodgson | THE VERY AIR SEEM +S FULL OF TERROR .
+bedroom | Varney the Vampire | MOONLIGHT COME +S IN THROUGH THE WINDOW AND FALL +S ON THE FLOOR .
+tower | Lovecraft | A OPEN WINDOW GAPES BLACK IN THE MOONLIGHT .
+bedroom | Le Fanu | THE ROOM IS HAUNTED HORRIBLY .
+kitchen | Poe | THE LOADED TABLE IS OVERTURNED .
+ruins | Lovecraft | NO MAN BUILT THIS PLACE .
+cellar | Stoker | THE WHOLE PLACE IS ALIVE WITH RATS .
+house | Stoker | THE WHOLE PLACE IS THICK WITH DUST .
+graveyard | Lovecraft | IT IS A PLACE OF UTTER SILENCE .
+any | Lewis | NO OTHER SOUND IS HEARD .
+corridor | Lewis | THE ECHO IS HEARD FAR BELOW .
+cellar | Lovecraft | THE STRANGEST THING IS FOUND HERE .
+graveyard | Shelley | THE COLD STARS SHINE IN MOCKERY .
+laboratory | Lovecraft | A STRANGE COLOUR SHINE +S WITH NO NAME .
+dungeon | Varney the Vampire | A GLEAM OF LIGHT SHINE +S INTO THE @ .
+lake | Lovecraft | A TERRIBLE LITTLE LIGHT SHINE +S IN THE DEEP .
+hall | Poe | A FAINT GLEAM OF LIGHT FALL +S THROUGH THE GLOOM .
+house | Poe | A AIR OF DEEP GLOOM HANG +S OVER ALL .
